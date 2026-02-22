@@ -1,0 +1,44 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Site packages
+Lib/
+lib/
+Include/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model files (IMPORTANT)
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+*.pb
+
+# Large datasets (IMPORTANT)
+data_images/
+*.zip
+*.tar
+*.gz
